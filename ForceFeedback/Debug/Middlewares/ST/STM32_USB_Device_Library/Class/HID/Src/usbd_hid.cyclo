@@ -1,0 +1,13 @@
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:924:16:USBD_HID_Init	3
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:988:16:USBD_HID_DeInit	2
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1023:16:USBD_HID_Setup	26
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1256:9:USBD_HID_SendReport	5
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1302:10:USBD_HID_GetPollingInterval	2
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1332:17:USBD_HID_GetFSCfgDesc	2
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1353:17:USBD_HID_GetHSCfgDesc	2
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1373:17:USBD_HID_GetOtherSpeedCfgDesc	2
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1394:16:USBD_HID_DataIn	5
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1431:17:USBD_HID_GetDeviceQualifierDesc	1
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1447:13:hid_normalize_set_report_payload	14
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1536:16:USBD_HID_EP0_RxReady	10
+../Middlewares/ST/STM32_USB_Device_Library/Class/HID/Src/usbd_hid.c:1597:16:USBD_HID_DataOut	3

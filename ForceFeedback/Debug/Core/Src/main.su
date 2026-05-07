@@ -1,0 +1,10 @@
+../Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	16	static,ignoring_inline_asm
+../Core/Src/main.c:158:5:_write	32	static
+../Core/Src/main.c:165:5:map_int	32	static
+../Core/Src/main.c:174:9:FFB_Render	104	static
+../Core/Src/main.c:366:5:main	80	static
+../Core/Src/main.c:677:6:SystemClock_Config	88	static
+../Core/Src/main.c:723:13:MX_TIM1_Init	96	static
+../Core/Src/main.c:798:13:MX_TIM2_Init	56	static
+../Core/Src/main.c:847:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:893:6:Error_Handler	4	static,ignoring_inline_asm
